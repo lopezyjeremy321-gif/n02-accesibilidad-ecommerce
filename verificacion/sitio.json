@@ -1,0 +1,25 @@
+{
+ "axe": {
+  "/ light": [],
+  "/es/ light": [],
+  "/es/alta/ light": [],
+  "/ dark": [],
+  "/es/ dark": [],
+  "/es/alta/ dark": []
+ },
+ "escaner_en_tienda_demo": {
+  "pide_confirmacion_antes": true,
+  "titulo": "Problemas detectados automáticamente: 6 (17)",
+  "problemas": [
+   "[crítico] Los botones deben tener texto discernible · 1",
+   "[crítico] Las imágenes deben tener texto alternativo · 5",
+   "[grave] Los elementos deben tener un contraste de colores suficiente · 4",
+   "[grave] El elemento <html> debe tener un atributo lang · 1",
+   "[grave] Los enlaces deben tener texto discernible · 3",
+   "[grave] All touch targets must be 24px large, or leave sufficient space · 3"
+  ]
+ },
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "axe_total": 0
+}

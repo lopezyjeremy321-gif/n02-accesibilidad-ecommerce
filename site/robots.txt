@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /alta/
+Sitemap: https://n02-accesibilidad-ecommerce.vercel.app/sitemap.xml
