@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Accessibility audit · up to 10 templates",
+    "precio": 1500,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_4AqavfS8G4L3HwLB7SxAcT"
+  },
+  {
+    "nombre": "Accessibility audit · up to 25 templates",
+    "precio": 3000,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_7Fc8x1SASsWUorrs5VynoL"
+  },
+  {
+    "nombre": "Accessibility audit · large or bilingual store",
+    "precio": 6000,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_1cofMRV1P5Hws1bTSzSCFr"
+  },
+  {
+    "nombre": "Accessibility monitoring",
+    "precio": 150,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_6cGs5hfyOZXhPDRqtqR5R3"
+  }
+]
