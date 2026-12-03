@@ -1,0 +1,13 @@
+# Accessibility audit for Shopify and WooCommerce stores
+
+> Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check.
+
+## Pages
+- [Accessibility audit for Shopify and WooCommerce stores](https://n02-accesibilidad-ecommerce.vercel.app/): Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check.
+- [Auditoría de accesibilidad WCAG para tiendas Shopify](https://n02-accesibilidad-ecommerce.vercel.app/es/): Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código y monitoreo. Sin overlays.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
