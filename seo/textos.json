@@ -1,0 +1,18 @@
+{
+  "/": {
+    "title": "Accessibility audit for Shopify and WooCommerce stores",
+    "description": "Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check."
+  },
+  "/es/": {
+    "title": "Auditoría de accesibilidad WCAG para tiendas Shopify",
+    "description": "Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código y monitoreo. Sin overlays."
+  },
+  "/alta/": {
+    "title": "Accessibility audit onboarding form for store owners",
+    "description": "Onboarding form for accessibility audit clients: share your store URL, platform, key templates, staging access and deadline. It opens an email you send."
+  },
+  "/es/alta/": {
+    "title": "Formulario de alta para auditoría de accesibilidad",
+    "description": "Formulario de alta para clientes de la auditoría de accesibilidad: URL de la tienda, plataforma, plantillas clave, acceso a staging y fecha límite."
+  }
+}
