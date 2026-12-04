@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does a WCAG 2.2 AA accessibility audit cost for a small online store?", "a": "US$1,500 for up to 10 templates, US$3,000 for up to 25 templates and US$6,000 for a large or bilingual store. Monthly monitoring after the audit is US$150."},
+    {"q": "What does the accessibility audit report for my store include?", "a": "A bilingual report where every issue has its WCAG criterion, a screenshot and the code fix, plus a prioritized plan. It is followed by a remediation sprint and a re-test."},
+    {"q": "How do you test my store manually, beyond automated accessibility scanners?", "a": "I buy a product using only the keyboard, test with NVDA and VoiceOver, and check zoom at 200% and 400% and reflow at 320 px. Automated tests also cover every template and interactive state, such as menus, modals and form errors."},
+    {"q": "Why not just install an accessibility overlay or widget on my Shopify store?", "a": "Because an overlay is not a fix, so I don't install them: I fix the code itself. In 2025 the FTC fined accessiBe US$1M over claims about what its overlay did."},
+    {"q": "Can I check one page of my own store for accessibility issues for free?", "a": "Yes. A bookmarklet runs axe-core in your own browser on a page of your store after you confirm you own it or are authorized, and nothing is sent to us."},
+    {"q": "What does monthly accessibility monitoring for an online store include?", "a": "For US$150 per month you get weekly automated testing, a monthly manual sample and a report."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta una auditoría de accesibilidad WCAG 2.2 AA para una tienda en línea pequeña?", "a": "US$1.500 hasta 10 plantillas, US$3.000 hasta 25 plantillas y US$6.000 para una tienda grande o bilingüe. El monitoreo mensual después de la auditoría cuesta US$150."},
+    {"q": "¿Qué incluye el informe de la auditoría de accesibilidad de mi tienda?", "a": "Un informe bilingüe en el que cada problema lleva su criterio WCAG, una captura y el código del arreglo, más un plan priorizado. Después vienen un sprint de corrección y una nueva prueba."},
+    {"q": "¿Cómo prueba mi tienda a mano, más allá de los escáneres automáticos de accesibilidad?", "a": "Compro un producto solo con teclado, pruebo con NVDA y VoiceOver, y reviso el zoom al 200 % y 400 % y el reflujo a 320 px. Las pruebas automáticas cubren además cada plantilla y estado interactivo, como menús, ventanas y errores de formulario."},
+    {"q": "¿Por qué no instalar un overlay o widget de accesibilidad en mi tienda Shopify?", "a": "Porque un overlay no es un arreglo, así que no los instalo: corrijo el código. En 2025 la FTC multó a accesiBe con 1 millón de dólares por lo que afirmaba de su overlay."},
+    {"q": "¿Puedo revisar gratis una página de mi propia tienda en busca de problemas de accesibilidad?", "a": "Sí. Un marcador ejecuta axe-core en su propio navegador sobre una página de su tienda, después de que confirme que es el dueño o tiene autorización, y no nos llega nada."},
+    {"q": "¿Qué incluye el monitoreo mensual de accesibilidad de una tienda en línea?", "a": "Por US$150 al mes recibe pruebas automáticas semanales, un muestreo manual mensual y un informe."}
+  ]
+}
