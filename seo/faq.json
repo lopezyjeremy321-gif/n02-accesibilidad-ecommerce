@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does a WCAG 2.2 AA accessibility audit cost for a small online store?", "a": "US$1,500 for up to 10 templates, US$3,000 for up to 25 templates and US$6,000 for a large or bilingual store. Monthly monitoring after the audit is US$150."},
-    {"q": "What does the accessibility audit report for my store include?", "a": "A bilingual report where every issue has its WCAG criterion, a screenshot and the code fix, plus a prioritized plan. It is followed by a remediation sprint and a re-test."},
-    {"q": "How do you test my store manually, beyond automated accessibility scanners?", "a": "I buy a product using only the keyboard, test with NVDA and VoiceOver, and check zoom at 200% and 400% and reflow at 320 px. Automated tests also cover every template and interactive state, such as menus, modals and form errors."},
-    {"q": "Why not just install an accessibility overlay or widget on my Shopify store?", "a": "Because an overlay is not a fix, so I don't install them: I fix the code itself. In 2025 the FTC fined accessiBe US$1M over claims about what its overlay did."},
-    {"q": "Can I check one page of my own store for accessibility issues for free?", "a": "Yes. A bookmarklet runs axe-core in your own browser on a page of your store after you confirm you own it or are authorized, and nothing is sent to us."},
-    {"q": "What does monthly accessibility monitoring for an online store include?", "a": "For US$150 per month you get weekly automated testing, a monthly manual sample and a report."}
+    {
+      "q": "How much does a WCAG 2.2 AA accessibility audit cost for a small online store?",
+      "a": "US$1,500 for up to 10 templates, US$3,000 for up to 25 templates and US$6,000 for a large or bilingual store. Monthly monitoring after the audit is US$150."
+    },
+    {
+      "q": "What does the accessibility audit report for my store include?",
+      "a": "A bilingual report where every issue has its WCAG criterion, a screenshot and the code fix, plus a prioritized plan. It is followed by a remediation sprint and a re-test."
+    },
+    {
+      "q": "How do you test my store manually, beyond automated accessibility scanners?",
+      "a": "I buy a product using only the keyboard, test with NVDA and VoiceOver, and check zoom at 200% and 400% and reflow at 320 px. Automated tests also cover every template and interactive state, such as menus, modals and form errors."
+    },
+    {
+      "q": "Why not just install an accessibility overlay or widget on my Shopify store?",
+      "a": "Because an overlay is not a fix, so I don't install them: I fix the code itself. In 2025 the FTC fined accessiBe US$1M over claims about what its overlay did."
+    },
+    {
+      "q": "Can I check one page of my own store for accessibility issues for free?",
+      "a": "Yes. A bookmarklet runs axe-core in your own browser on a page of your store after you confirm you own it or are authorized, and nothing is sent to us."
+    },
+    {
+      "q": "What does monthly accessibility monitoring for an online store include?",
+      "a": "For US$150 per month you get weekly automated testing, a monthly manual sample and a report."
+    },
+    {
+      "q": "What is WCAG 2.2 AA, in plain words, for an online store owner?",
+      "a": "WCAG 2.2 is the W3C's set of web accessibility guidelines, and level AA is the common target: text alternatives, enough contrast, full keyboard use, clear labels and errors, so people with disabilities can browse and buy."
+    },
+    {
+      "q": "What changed in WCAG 2.2 compared with WCAG 2.1?",
+      "a": "WCAG 2.2 added criteria such as focus not hidden behind sticky elements, a minimum target size, alternatives to dragging, accessible login and not asking for the same information twice. Those often show up in checkouts."
+    },
+    {
+      "q": "What counts as a template in the accessibility audit pricing?",
+      "a": "A template is a page type, such as home, category, product, cart, checkout, account or a form. Testing one template covers every page built on it, which is why stores are priced by templates."
+    },
+    {
+      "q": "Which audit plan fits a bilingual Shopify or WooCommerce store?",
+      "a": "The large or bilingual store plan, US$6,000, because both language versions are tested. Smaller single-language stores fit the 10-template plan at US$1,500 or the 25-template plan at US$3,000."
+    },
+    {
+      "q": "Is there a launch price for the accessibility audit?",
+      "a": "Yes. While the first reviews come in, launch prices are US$400 to US$900 for the audit, US$800 to US$2,500 for fixes and US$149 per month for monitoring."
+    },
+    {
+      "q": "Are the code fixes included in the audit price?",
+      "a": "The audit tiers cover testing and the bilingual report with a suggested fix for each issue. The remediation sprint and re-test are optional and quoted separately."
+    },
+    {
+      "q": "How is payment split for the audit, the fixes and monitoring?",
+      "a": "The audit is paid 100% up front, remediation is paid 50% to start and 50% on delivery, and monitoring is paid monthly, by card through Creem."
+    },
+    {
+      "q": "Can automated accessibility scanners find every problem on my store?",
+      "a": "No. Automated tests find only part of the issues; problems like a confusing focus order or a checkout that a screen reader cannot follow need manual testing."
+    },
+    {
+      "q": "The free check found no issues; does that mean my store is accessible?",
+      "a": "No. It means nothing was detected automatically on that one page. Manual tests with the keyboard and a screen reader are still needed."
+    },
+    {
+      "q": "Why doesn't the free accessibility check run on my store?",
+      "a": "Your store probably blocks external scripts with a security policy. Write in and the page is checked with your written authorization instead."
+    },
+    {
+      "q": "How do I install and use the free accessibility bookmarklet?",
+      "a": "Drag the button to your bookmarks bar, open a page of your own store and click it. You can also copy the code shown on the page into a new bookmark."
+    },
+    {
+      "q": "Can I run the free accessibility check on a competitor's website?",
+      "a": "No. The checker asks you to confirm you own the site or are authorized to check it, and it is meant only for your own store."
+    },
+    {
+      "q": "Is the free one-page check the same as an accessibility audit?",
+      "a": "No. It is an automated, partial check of one page; an audit covers every key template and state with manual keyboard and screen reader testing."
+    },
+    {
+      "q": "What is axe-core, the engine behind the free check?",
+      "a": "axe-core is an open-source accessibility testing engine by Deque Systems, licensed under MPL 2.0. It runs in your browser and reports issues it can detect automatically."
+    },
+    {
+      "q": "What are NVDA and VoiceOver, and why test with both?",
+      "a": "They are screen readers: NVDA is a free one for Windows and VoiceOver is built into Apple devices like the iPhone. Shoppers use both, and they behave differently."
+    },
+    {
+      "q": "Why test an online store at 200% and 400% zoom and at 320 px wide?",
+      "a": "WCAG asks that text can be enlarged to 200% and that content reflows at 320 CSS pixels, roughly 400% zoom on a laptop, without losing content or needing sideways scrolling."
+    },
+    {
+      "q": "What accessibility barriers most often block a purchase on a store?",
+      "a": "In the demo store plan, the top ones were an add-to-cart button without an accessible name, a focus trap in a newsletter pop-up and checkout fields without labels or linked errors."
+    },
+    {
+      "q": "How are accessibility fixes prioritized in the remediation plan?",
+      "a": "First what blocks a purchase for keyboard or screen reader users, then what affects the most pages, and cosmetic issues last, each with its estimated effort."
+    },
+    {
+      "q": "Do you need admin access or a staging copy of my store?",
+      "a": "The onboarding form asks how staging access will be given. Testing covers only the URLs you authorize in writing, with staging preferred."
+    },
+    {
+      "q": "Does the European Accessibility Act apply to my online store?",
+      "a": "Since June 28, 2025 it applies to B2C e-commerce in the EU, while micro-enterprises that provide services are exempt. Check your case with a lawyer; this is not legal advice."
+    },
+    {
+      "q": "Does Spain's Ley 11/2023 affect small online shops?",
+      "a": "Ley 11/2023 is how Spain applies the European Accessibility Act, and it covers B2C stores. Whether it applies to yours depends on your size and activity; this is not legal advice."
+    },
+    {
+      "q": "Do you audit against EN 301 549 for stores selling in the EU?",
+      "a": "Yes. For EU clients the audit is done against WCAG 2.2 AA and EN 301 549, the European accessibility standard."
+    },
+    {
+      "q": "Do I get an accessibility statement for my store?",
+      "a": "A statement template is proposed during monitoring. It describes the site as partially conformant with known issues and dates, and it should be adapted and reviewed with your lawyer."
+    },
+    {
+      "q": "What does partially conformant mean in an accessibility statement?",
+      "a": "It means the site meets most of WCAG 2.2 AA but some known issues remain, listed with their target fix dates. It is more honest than claiming full conformance without evidence."
+    },
+    {
+      "q": "Do small online stores really get sued over web accessibility?",
+      "a": "Yes. UsableNet counted 5,114 digital accessibility lawsuits in the US in 2025, about 64% against companies under US$25M in revenue."
+    },
+    {
+      "q": "Can a store be sued again over accessibility after a first case?",
+      "a": "It happens: 1,427 of the US lawsuits UsableNet counted in 2025 were against companies already sued before. Keeping fixes from regressing matters; this is not legal advice."
+    },
+    {
+      "q": "I already have an accessibility overlay installed; what happens to it?",
+      "a": "Overlays are not installed or recommended, and the audit tests your store's real code. Whether to remove the widget is your decision; the barriers are fixed in code either way."
+    },
+    {
+      "q": "Can my own developer apply the accessibility fixes?",
+      "a": "Yes. Every issue in the report comes with a suggested code fix, so your developer can apply it, or you can hire the remediation sprint."
+    },
+    {
+      "q": "How are the accessibility fixes documented?",
+      "a": "Fixes are made in blocks with one commit per fix citing its WCAG criterion, and the re-test produces a before and after report."
+    },
+    {
+      "q": "What is in the one-page summary after the audit?",
+      "a": "The 5 fixes that reduce the most risk, with their estimated effort, so you know where to start even before reading the full report."
+    },
+    {
+      "q": "Do you test the third-party apps and services my store uses?",
+      "a": "Only the URLs you authorize in writing are tested, and third-party systems are not tested. Issues that show up on your pages are still reported."
+    },
+    {
+      "q": "Can I use the audit report as proof that my store is compliant?",
+      "a": "No. It documents conformance findings at a point in time; it is not a legal seal or a promise of compliance. It is a dated record of your work on accessibility."
+    },
+    {
+      "q": "What does the before and after demo store show?",
+      "a": "A demo store with 40 seeded failures, each with its WCAG criterion and fix, and the same store after the fixes with 0 axe violations and full keyboard use. It is a demo, not a client."
+    },
+    {
+      "q": "Why do accessibility problems come back after an audit?",
+      "a": "New products, theme updates, apps and pop-ups bring barriers back. Weekly automated tests and a monthly manual sample catch them before shoppers do."
+    },
+    {
+      "q": "What do you need from me to start an accessibility audit?",
+      "a": "The onboarding form asks for your store URL, platform, key templates, how staging access will be given, your deadline and whether you received a demand letter or lawsuit."
+    },
+    {
+      "q": "Are my store's staging credentials kept safe during the audit?",
+      "a": "Yes. Staging credentials and findings are confidential, kept outside public repositories and deleted 30 days after the engagement."
+    },
+    {
+      "q": "Will you test my store without my authorization?",
+      "a": "Never. Every audit starts with your written authorization of the URLs to test."
+    },
+    {
+      "q": "How should I write alt text for product images?",
+      "a": "Describe what a shopper needs to choose: the product, color, pattern or detail shown, without repeating the product title. Purely decorative images should have empty alt text."
+    },
+    {
+      "q": "Do product videos on my store need captions?",
+      "a": "Under WCAG AA, prerecorded videos with sound need captions, and important visual information should also be available through audio description."
+    },
+    {
+      "q": "What is a keyboard focus trap and why does it block sales?",
+      "a": "It is when keyboard focus gets stuck in an element, such as a pop-up, and cannot leave it. A keyboard or screen reader user then cannot reach the cart or checkout."
+    },
+    {
+      "q": "What is an accessible name on a button?",
+      "a": "It is the text a screen reader announces for a control. An icon-only add-to-cart button without one is read as just button, so the shopper does not know what it does."
+    },
+    {
+      "q": "What contrast ratio do prices and text need under WCAG AA?",
+      "a": "Normal text needs a contrast ratio of at least 4.5 to 1 with its background, and large text at least 3 to 1. Light-gray prices often fail it."
+    },
+    {
+      "q": "How can I quickly test whether my checkout works with only a keyboard?",
+      "a": "Use Tab and Shift+Tab to move, Enter and Space to activate and arrow keys in menus. Check that focus is always visible and that you can reach and press the pay button."
+    },
+    {
+      "q": "Can I cancel accessibility monitoring?",
+      "a": "Yes. Monthly plans cancel with 30 days' notice, and months already started are not refunded."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta una auditoría de accesibilidad WCAG 2.2 AA para una tienda en línea pequeña?", "a": "US$1.500 hasta 10 plantillas, US$3.000 hasta 25 plantillas y US$6.000 para una tienda grande o bilingüe. El monitoreo mensual después de la auditoría cuesta US$150."},
-    {"q": "¿Qué incluye el informe de la auditoría de accesibilidad de mi tienda?", "a": "Un informe bilingüe en el que cada problema lleva su criterio WCAG, una captura y el código del arreglo, más un plan priorizado. Después vienen un sprint de corrección y una nueva prueba."},
-    {"q": "¿Cómo prueba mi tienda a mano, más allá de los escáneres automáticos de accesibilidad?", "a": "Compro un producto solo con teclado, pruebo con NVDA y VoiceOver, y reviso el zoom al 200 % y 400 % y el reflujo a 320 px. Las pruebas automáticas cubren además cada plantilla y estado interactivo, como menús, ventanas y errores de formulario."},
-    {"q": "¿Por qué no instalar un overlay o widget de accesibilidad en mi tienda Shopify?", "a": "Porque un overlay no es un arreglo, así que no los instalo: corrijo el código. En 2025 la FTC multó a accesiBe con 1 millón de dólares por lo que afirmaba de su overlay."},
-    {"q": "¿Puedo revisar gratis una página de mi propia tienda en busca de problemas de accesibilidad?", "a": "Sí. Un marcador ejecuta axe-core en su propio navegador sobre una página de su tienda, después de que confirme que es el dueño o tiene autorización, y no nos llega nada."},
-    {"q": "¿Qué incluye el monitoreo mensual de accesibilidad de una tienda en línea?", "a": "Por US$150 al mes recibe pruebas automáticas semanales, un muestreo manual mensual y un informe."}
+    {
+      "q": "¿Cuánto cuesta una auditoría de accesibilidad WCAG 2.2 AA para una tienda en línea pequeña?",
+      "a": "US$1.500 hasta 10 plantillas, US$3.000 hasta 25 plantillas y US$6.000 para una tienda grande o bilingüe. El monitoreo mensual después de la auditoría cuesta US$150."
+    },
+    {
+      "q": "¿Qué incluye el informe de la auditoría de accesibilidad de mi tienda?",
+      "a": "Un informe bilingüe en el que cada problema lleva su criterio WCAG, una captura y el código del arreglo, más un plan priorizado. Después vienen un sprint de corrección y una nueva prueba."
+    },
+    {
+      "q": "¿Cómo prueba mi tienda a mano, más allá de los escáneres automáticos de accesibilidad?",
+      "a": "Compro un producto solo con teclado, pruebo con NVDA y VoiceOver, y reviso el zoom al 200 % y 400 % y el reflujo a 320 px. Las pruebas automáticas cubren además cada plantilla y estado interactivo, como menús, ventanas y errores de formulario."
+    },
+    {
+      "q": "¿Por qué no instalar un overlay o widget de accesibilidad en mi tienda Shopify?",
+      "a": "Porque un overlay no es un arreglo, así que no los instalo: corrijo el código. En 2025 la FTC multó a accesiBe con 1 millón de dólares por lo que afirmaba de su overlay."
+    },
+    {
+      "q": "¿Puedo revisar gratis una página de mi propia tienda en busca de problemas de accesibilidad?",
+      "a": "Sí. Un marcador ejecuta axe-core en su propio navegador sobre una página de su tienda, después de que confirme que es el dueño o tiene autorización, y no nos llega nada."
+    },
+    {
+      "q": "¿Qué incluye el monitoreo mensual de accesibilidad de una tienda en línea?",
+      "a": "Por US$150 al mes recibe pruebas automáticas semanales, un muestreo manual mensual y un informe."
+    },
+    {
+      "q": "¿Qué es WCAG 2.2 AA, en palabras sencillas, para el dueño de una tienda en línea?",
+      "a": "WCAG 2.2 son las pautas de accesibilidad web del W3C, y el nivel AA es el objetivo habitual: textos alternativos, contraste suficiente, uso completo con teclado y etiquetas y errores claros, para que personas con discapacidad puedan navegar y comprar."
+    },
+    {
+      "q": "¿Qué cambió en WCAG 2.2 respecto a WCAG 2.1?",
+      "a": "WCAG 2.2 añadió criterios como que el foco no quede tapado por elementos fijos, un tamaño mínimo de objetivo, alternativas a arrastrar, inicio de sesión accesible y no pedir dos veces el mismo dato. Suelen aparecer en el proceso de pago."
+    },
+    {
+      "q": "¿Qué cuenta como plantilla en el precio de la auditoría de accesibilidad?",
+      "a": "Una plantilla es un tipo de página, como inicio, categoría, producto, carrito, pago, cuenta o un formulario. Probar una plantilla cubre todas las páginas hechas con ella, por eso las tiendas se cotizan por plantillas."
+    },
+    {
+      "q": "¿Qué plan de auditoría le corresponde a una tienda Shopify o WooCommerce bilingüe?",
+      "a": "El de tienda grande o bilingüe, de US$6.000, porque se prueban las dos versiones de idioma. Las tiendas más pequeñas en un idioma encajan en el plan de 10 plantillas, de US$1.500, o en el de 25, de US$3.000."
+    },
+    {
+      "q": "¿Hay precio de lanzamiento para la auditoría de accesibilidad?",
+      "a": "Sí. Mientras llegan las primeras reseñas, los precios de lanzamiento son de US$400 a US$900 la auditoría, de US$800 a US$2.500 la corrección y US$149 al mes el monitoreo."
+    },
+    {
+      "q": "¿Las correcciones del código están incluidas en el precio de la auditoría?",
+      "a": "Los planes de auditoría cubren las pruebas y el informe bilingüe con un arreglo sugerido para cada problema. El sprint de corrección y la nueva prueba son opcionales y se cotizan aparte."
+    },
+    {
+      "q": "¿Cómo se paga la auditoría, la corrección y el monitoreo?",
+      "a": "La auditoría se paga 100 % al inicio, la corrección 50 % al empezar y 50 % a la entrega, y el monitoreo cada mes, con tarjeta por Creem."
+    },
+    {
+      "q": "¿Los escáneres automáticos de accesibilidad encuentran todos los problemas de mi tienda?",
+      "a": "No. Las pruebas automáticas encuentran solo una parte; problemas como un orden de foco confuso o un pago que un lector de pantalla no puede seguir necesitan pruebas manuales."
+    },
+    {
+      "q": "El chequeo gratuito no encontró problemas, ¿mi tienda ya es accesible?",
+      "a": "No. Significa que no se detectó nada automáticamente en esa página. Siguen haciendo falta pruebas manuales con teclado y lector de pantalla."
+    },
+    {
+      "q": "¿Por qué el chequeo gratuito de accesibilidad no funciona en mi tienda?",
+      "a": "Lo más probable es que su tienda bloquee scripts externos con una política de seguridad. Escríbanos y revisamos la página con su autorización escrita."
+    },
+    {
+      "q": "¿Cómo instalo y uso el marcador gratuito de accesibilidad?",
+      "a": "Arrastre el botón a la barra de marcadores, abra una página de su propia tienda y haga clic. También puede copiar el código que aparece en la página en un marcador nuevo."
+    },
+    {
+      "q": "¿Puedo usar el chequeo gratuito de accesibilidad en la web de un competidor?",
+      "a": "No. El revisor le pide confirmar que es el dueño del sitio o tiene autorización para revisarlo, y está pensado solo para su propia tienda."
+    },
+    {
+      "q": "¿El chequeo gratuito de una página es lo mismo que una auditoría de accesibilidad?",
+      "a": "No. Es una revisión automática y parcial de una página; la auditoría cubre cada plantilla y estado clave con pruebas manuales de teclado y lector de pantalla."
+    },
+    {
+      "q": "¿Qué es axe-core, el motor del chequeo gratuito?",
+      "a": "axe-core es un motor de pruebas de accesibilidad de código abierto de Deque Systems, con licencia MPL 2.0. Corre en su navegador e informa de los problemas que puede detectar automáticamente."
+    },
+    {
+      "q": "¿Qué son NVDA y VoiceOver y por qué probar con los dos?",
+      "a": "Son lectores de pantalla: NVDA es gratuito para Windows y VoiceOver viene en los dispositivos de Apple como el iPhone. Los compradores usan ambos y se comportan distinto."
+    },
+    {
+      "q": "¿Por qué probar una tienda con zoom al 200 % y 400 % y a 320 px de ancho?",
+      "a": "WCAG pide que el texto se pueda ampliar al 200 % y que el contenido se reacomode a 320 píxeles CSS, más o menos un zoom del 400 % en un portátil, sin perder contenido ni obligar a desplazarse de lado."
+    },
+    {
+      "q": "¿Qué barreras de accesibilidad suelen bloquear una compra en una tienda?",
+      "a": "En el plan de la tienda demo, las primeras fueron un botón de añadir al carrito sin nombre accesible, una trampa de foco en la ventana del boletín y campos del pago sin etiqueta ni error asociado."
+    },
+    {
+      "q": "¿Cómo se priorizan los arreglos en el plan de remediación?",
+      "a": "Primero lo que bloquea una compra a quien usa teclado o lector de pantalla, después lo que afecta a más páginas y al final lo cosmético, cada cosa con su esfuerzo estimado."
+    },
+    {
+      "q": "¿Necesita acceso de administrador o una copia de staging de mi tienda?",
+      "a": "El formulario de alta pregunta cómo se dará el acceso a staging. Solo se prueban las URL que usted autoriza por escrito, mejor en staging."
+    },
+    {
+      "q": "¿La Ley Europea de Accesibilidad aplica a mi tienda en línea?",
+      "a": "Desde el 28 de junio de 2025 aplica al comercio electrónico B2C en la UE, y las microempresas que prestan servicios están exentas. Revise su caso con un abogado; esto no es asesoría legal."
+    },
+    {
+      "q": "¿La Ley 11/2023 de España afecta a las tiendas en línea pequeñas?",
+      "a": "La Ley 11/2023 es cómo España aplica la Ley Europea de Accesibilidad, y cubre las tiendas B2C. Si aplica a la suya depende de su tamaño y actividad; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Audita según EN 301 549 para tiendas que venden en la UE?",
+      "a": "Sí. Para clientes de la UE la auditoría se hace según WCAG 2.2 AA y EN 301 549, la norma europea de accesibilidad."
+    },
+    {
+      "q": "¿Recibo una declaración de accesibilidad para mi tienda?",
+      "a": "Durante el monitoreo se propone una plantilla de declaración. Describe el sitio como parcialmente conforme, con los problemas conocidos y sus fechas, y debe adaptarse y revisarse con su abogado."
+    },
+    {
+      "q": "¿Qué significa parcialmente conforme en una declaración de accesibilidad?",
+      "a": "Significa que el sitio cumple la mayor parte de WCAG 2.2 AA pero quedan problemas conocidos, listados con su fecha prevista de corrección. Es más honesto que afirmar conformidad total sin pruebas."
+    },
+    {
+      "q": "¿De verdad demandan a tiendas en línea pequeñas por accesibilidad web?",
+      "a": "Sí. UsableNet contó 5.114 demandas de accesibilidad digital en EE. UU. en 2025, cerca del 64 % contra empresas con menos de US$25 millones de ingresos."
+    },
+    {
+      "q": "¿Pueden volver a demandar a una tienda por accesibilidad después de un primer caso?",
+      "a": "Ocurre: 1.427 de las demandas que UsableNet contó en EE. UU. en 2025 fueron contra empresas ya demandadas antes. Evitar que los arreglos retrocedan importa; esto no es asesoría legal."
+    },
+    {
+      "q": "Ya tengo un overlay de accesibilidad instalado, ¿qué pasa con él?",
+      "a": "No se instalan ni se recomiendan overlays, y la auditoría prueba el código real de su tienda. Quitar el widget es decisión suya; las barreras se corrigen en el código de todos modos."
+    },
+    {
+      "q": "¿Mi propio desarrollador puede aplicar los arreglos de accesibilidad?",
+      "a": "Sí. Cada problema del informe trae un arreglo de código sugerido, así que su desarrollador puede aplicarlo, o puede contratar el sprint de corrección."
+    },
+    {
+      "q": "¿Cómo quedan documentados los arreglos de accesibilidad?",
+      "a": "Los arreglos se hacen por bloques, con un commit por arreglo que cita su criterio WCAG, y la nueva prueba produce un informe de antes y después."
+    },
+    {
+      "q": "¿Qué trae el resumen de una página después de la auditoría?",
+      "a": "Los 5 arreglos que más reducen el riesgo, con su esfuerzo estimado, para que sepa por dónde empezar incluso antes de leer el informe completo."
+    },
+    {
+      "q": "¿Prueban las aplicaciones y servicios de terceros que usa mi tienda?",
+      "a": "Solo se prueban las URL que usted autoriza por escrito, y no se prueban sistemas de terceros. Los problemas que aparecen en sus páginas sí se informan."
+    },
+    {
+      "q": "¿Puedo usar el informe de la auditoría como prueba de que mi tienda cumple?",
+      "a": "No. Documenta hallazgos de conformidad en una fecha; no es un sello legal ni una promesa de cumplimiento. Es un registro fechado de su trabajo en accesibilidad."
+    },
+    {
+      "q": "¿Qué muestra la tienda demo de antes y después?",
+      "a": "Una tienda demo con 40 fallos sembrados, cada uno con su criterio WCAG y su arreglo, y la misma tienda después de corregir, con 0 violaciones de axe y uso completo con teclado. Es un demo, no un cliente."
+    },
+    {
+      "q": "¿Por qué vuelven los problemas de accesibilidad después de una auditoría?",
+      "a": "Los productos nuevos, las actualizaciones del tema, las aplicaciones y las ventanas emergentes traen barreras de vuelta. Las pruebas automáticas semanales y un muestreo manual mensual las detectan antes que los compradores."
+    },
+    {
+      "q": "¿Qué necesita de mí para empezar una auditoría de accesibilidad?",
+      "a": "El formulario de alta pide la URL de la tienda, la plataforma, las plantillas clave, cómo se dará el acceso a staging, su fecha límite y si recibió una carta de demanda o una demanda."
+    },
+    {
+      "q": "¿Los accesos a staging de mi tienda están protegidos durante la auditoría?",
+      "a": "Sí. Los accesos y los hallazgos son confidenciales, se guardan fuera de repositorios públicos y se borran 30 días después de terminar."
+    },
+    {
+      "q": "¿Van a revisar mi tienda sin mi autorización?",
+      "a": "Nunca. Toda auditoría empieza con su autorización escrita de las URL que se van a probar."
+    },
+    {
+      "q": "¿Cómo escribo el texto alternativo de las fotos de producto?",
+      "a": "Describa lo que el comprador necesita para elegir: el producto, el color, el estampado o el detalle que se ve, sin repetir el título. Las imágenes solo decorativas deben llevar el texto alternativo vacío."
+    },
+    {
+      "q": "¿Los videos de producto de mi tienda necesitan subtítulos?",
+      "a": "Según WCAG AA, los videos grabados con sonido necesitan subtítulos, y la información visual importante también debe ofrecerse con audiodescripción."
+    },
+    {
+      "q": "¿Qué es una trampa de foco del teclado y por qué bloquea ventas?",
+      "a": "Es cuando el foco del teclado queda atrapado en un elemento, como una ventana emergente, y no puede salir. Quien usa teclado o lector de pantalla ya no llega al carrito ni al pago."
+    },
+    {
+      "q": "¿Qué es el nombre accesible de un botón?",
+      "a": "Es el texto que anuncia un lector de pantalla para un control. Un botón de añadir al carrito que solo tiene un icono y no tiene nombre se lee como botón, y el comprador no sabe qué hace."
+    },
+    {
+      "q": "¿Qué contraste necesitan los precios y el texto según WCAG AA?",
+      "a": "El texto normal necesita una relación de contraste de al menos 4,5 a 1 con su fondo, y el texto grande al menos 3 a 1. Los precios en gris claro suelen fallar."
+    },
+    {
+      "q": "¿Cómo pruebo rápido si mi proceso de pago funciona solo con teclado?",
+      "a": "Use Tab y Mayús+Tab para moverse, Intro y Espacio para activar y las flechas en los menús. Compruebe que el foco siempre se ve y que puede llegar al botón de pagar y pulsarlo."
+    },
+    {
+      "q": "¿Puedo cancelar el monitoreo de accesibilidad?",
+      "a": "Sí. Los planes mensuales se cancelan con 30 días de aviso, y los meses ya empezados no se reembolsan."
+    }
   ]
 }
