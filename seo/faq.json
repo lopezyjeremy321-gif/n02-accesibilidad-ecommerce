@@ -402,5 +402,409 @@
       "q": "¿Puedo cancelar el monitoreo de accesibilidad?",
       "a": "Sí. Los planes mensuales se cancelan con 30 días de aviso, y los meses ya empezados no se reembolsan."
     }
+  ],
+  "/accessibility-monitoring/": [
+    {
+      "q": "How much does ongoing accessibility monitoring cost for a Shopify or WooCommerce store?",
+      "a": "US$150 a month, paid by card through Creem. It covers a weekly automated re-audit, a monthly manual sample and a report."
+    },
+    {
+      "q": "What happens every week in the accessibility monitoring plan?",
+      "a": "Your authorized pages are re-tested with axe-core, the same automated engine used in the audit, so new automated-detectable barriers show up within days."
+    },
+    {
+      "q": "What does the monthly manual accessibility sample check?",
+      "a": "A sample of your store is tested by hand: shopping with only the keyboard, with a screen reader such as NVDA or VoiceOver, and with zoom. Those are the barriers automated tools miss."
+    },
+    {
+      "q": "What is in the monthly accessibility monitoring report?",
+      "a": "What changed since the last report, the barriers found with their WCAG criterion, and what to fix first."
+    },
+    {
+      "q": "Why does a store that passed an accessibility audit need monitoring at all?",
+      "a": "An audit describes your store on one date. New products, theme updates, apps, pop-ups and campaigns keep changing the code, and each change can bring a barrier back."
+    },
+    {
+      "q": "Which store changes most often break accessibility after an audit?",
+      "a": "Theme updates, new apps and widgets, pop-ups and banners, new product images without alt text and new forms. Monitoring is built to catch those."
+    },
+    {
+      "q": "Is accessibility monitoring a replacement for the full WCAG audit?",
+      "a": "No. Monitoring keeps an audited store from slipping. If your store was never audited, the audit and fixes come first."
+    },
+    {
+      "q": "Can I buy accessibility monitoring without having done the audit with you?",
+      "a": "Monitoring is offered as the step after the audit and fixes. If your store was audited elsewhere, book a 15-minute call first so the baseline can be agreed."
+    },
+    {
+      "q": "Does the monthly fee include fixing the accessibility problems that monitoring finds?",
+      "a": "The report says what to fix and in what order. Code fixes are quoted separately as a remediation sprint, or your own developer can apply them."
+    },
+    {
+      "q": "Can my developer or agency fix the issues from the monitoring report?",
+      "a": "Yes. Each issue comes with its WCAG criterion so your developer knows what to change, and the next weekly run shows whether the fix worked."
+    },
+    {
+      "q": "Does accessibility monitoring work for WordPress stores as well as Shopify?",
+      "a": "Yes. It covers Shopify, WooCommerce and WordPress stores, the same platforms as the audit."
+    },
+    {
+      "q": "Do you need admin access to my store to monitor accessibility?",
+      "a": "No admin access is needed for testing the pages you authorize. A staging copy is preferred when changes are tested before going live."
+    },
+    {
+      "q": "Which pages of my store are monitored for accessibility?",
+      "a": "The URLs you authorize in writing, usually the key templates: home, category, product, cart, checkout, account and forms."
+    },
+    {
+      "q": "Will you monitor my store's accessibility without written authorization?",
+      "a": "No. Only URLs you authorize in writing are tested, and third-party systems are never tested."
+    },
+    {
+      "q": "Does monitoring test the third-party apps installed on my store?",
+      "a": "It tests your pages as shoppers see them, including what apps add to them. It does not test the app vendors' own systems."
+    },
+    {
+      "q": "Can accessibility monitoring make my store ADA compliant?",
+      "a": "No one can honestly promise that. Monitoring documents findings over time and helps you fix barriers quickly, which lowers risk, but it is not a legal certification."
+    },
+    {
+      "q": "Is a monthly monitoring report proof of accessibility compliance in a lawsuit?",
+      "a": "No. It documents findings at a point in time and the work done. Your lawyer decides how to use it; this is not legal advice."
+    },
+    {
+      "q": "What if I receive an accessibility demand letter while on monitoring?",
+      "a": "Contact your lawyer first. Your lawyer leads the legal strategy and the monitoring history and findings can be provided as technical input."
+    },
+    {
+      "q": "Will monitoring install an accessibility overlay or widget on my store?",
+      "a": "No. Overlays are not installed or recommended. Monitoring tests the code your shoppers use."
+    },
+    {
+      "q": "What is an accessibility statement and do I get one with monitoring?",
+      "a": "It is a public page that says how accessible your site is, the known issues and how to report a barrier. A template is proposed during monitoring, to adapt and review with your lawyer."
+    },
+    {
+      "q": "How often should an online store re-test its accessibility?",
+      "a": "As often as the store changes. Weekly automated runs catch quick regressions; a monthly manual check catches what automation cannot see."
+    },
+    {
+      "q": "What share of accessibility problems can automated testing find?",
+      "a": "Only part of them. Keyboard traps, confusing screen reader order or a checkout that cannot be finished often need a person to test, which is why the plan includes a manual sample."
+    },
+    {
+      "q": "Why test with both a keyboard and a screen reader every month?",
+      "a": "Many shoppers do not use a mouse, and screen reader users depend on labels and order that a page can look fine without. Both are quick ways to find purchase-blocking barriers."
+    },
+    {
+      "q": "Does accessibility monitoring check color contrast on new banners and sale badges?",
+      "a": "Automated runs flag text contrast below WCAG AA in the page code. Text inside images needs a manual look, which the monthly sample can include."
+    },
+    {
+      "q": "Does monitoring catch missing alt text on new product images?",
+      "a": "Yes, automated runs flag images without a text alternative. Whether the alt text actually describes the product needs a human check."
+    },
+    {
+      "q": "How fast will I hear about a new accessibility barrier?",
+      "a": "Automated checks run weekly, so a regression usually appears within a week; the monthly report puts it in context with what to fix first."
+    },
+    {
+      "q": "Can I cancel the accessibility monitoring subscription?",
+      "a": "Yes. Monthly plans cancel with 30 days' notice, and a month already started is not refunded."
+    },
+    {
+      "q": "How is accessibility monitoring paid and who sends the invoice?",
+      "a": "Monthly, by card through Creem, which is the merchant of record and handles tax and invoices."
+    },
+    {
+      "q": "Is there a launch price for accessibility monitoring?",
+      "a": "The home page lists a launch price of US$149 a month while first reviews are collected; the checkout link on this page is for US$150 a month."
+    },
+    {
+      "q": "Can monitoring cover a bilingual store in English and Spanish?",
+      "a": "Yes, tell us which language versions to include in the authorized URLs. Spanish content review such as alt text and captions is a separate option in the statement of work."
+    },
+    {
+      "q": "Does accessibility monitoring apply to stores selling into the EU?",
+      "a": "It can be part of how an EU store keeps track of accessibility, and EU audits refer to EN 301 549. Whether the European Accessibility Act applies to your store is a question for your lawyer."
+    },
+    {
+      "q": "Is accessibility monitoring worth it for a small store with few updates?",
+      "a": "It is most useful for stores that change often. If your store rarely changes, a re-test after each big update may be enough; a 15-minute call can help decide."
+    },
+    {
+      "q": "What is a regression in web accessibility?",
+      "a": "A barrier that was fixed and comes back, or a new one introduced by a change, such as a theme update that removes visible focus or a pop-up that traps the keyboard."
+    },
+    {
+      "q": "Why do pop-ups and cookie banners often break accessibility?",
+      "a": "They can trap keyboard focus, hide content from screen readers or lack a labelled close button, which can stop a shopper before checkout."
+    },
+    {
+      "q": "Can a Shopify theme update undo accessibility fixes?",
+      "a": "Yes. If fixes were made in theme files, an update or a new theme can replace them. Weekly re-tests show quickly if that happened."
+    },
+    {
+      "q": "What should I do first when the monitoring report shows a new barrier?",
+      "a": "Fix what blocks a purchase first: checkout, cart, product and forms. The report orders the findings so you know where to start."
+    },
+    {
+      "q": "Do I need to tell you when we launch a new page or campaign?",
+      "a": "It helps. New URLs need to be added to the authorized list so they are included in the weekly runs and manual sample."
+    },
+    {
+      "q": "Are my store credentials and findings kept private during monitoring?",
+      "a": "Yes. Staging credentials and findings are confidential, kept out of public repositories and deleted 30 days after the engagement ends."
+    },
+    {
+      "q": "What is the difference between this monitoring and an automated accessibility scanner subscription?",
+      "a": "A scanner gives you automated results only. This plan adds a person who tests a sample by hand each month and explains what to fix first."
+    },
+    {
+      "q": "Can I see what the accessibility tooling finds before subscribing?",
+      "a": "Yes. The free check on the home page runs axe-core on one page of your own store in your browser, and the case study shows a demo store before and after fixes."
+    },
+    {
+      "q": "Does the free one-page check replace weekly monitoring?",
+      "a": "No. It is one automated look at one page that you run yourself; monitoring repeats the tests every week on all authorized pages and adds manual testing."
+    },
+    {
+      "q": "What does WCAG 2.2 AA mean for a store that is already being monitored?",
+      "a": "It is the standard each finding is mapped to. Monitoring checks that changes to your store keep meeting the criteria that were fixed."
+    },
+    {
+      "q": "Can monitoring help me keep my accessibility statement up to date?",
+      "a": "Yes. The monthly findings show which known issues were fixed and which are new, which is what the statement's list of known issues needs."
+    },
+    {
+      "q": "Who does the manual accessibility testing in the monitoring plan?",
+      "a": "Jeremy López, who also runs the audits, working remotely from the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "How do I start accessibility monitoring for my store?",
+      "a": "Subscribe through the Creem link on this page or book a 15-minute call, then send the list of URLs you authorize for testing."
+    },
+    {
+      "q": "Can an agency use accessibility monitoring for several client stores?",
+      "a": "Each store needs its own written authorization from the owner. For several stores, book a call to agree the scope before subscribing."
+    },
+    {
+      "q": "Does accessibility monitoring slow down my store or change its code?",
+      "a": "No. Testing loads your pages like a visitor and does not install anything on your store."
+    },
+    {
+      "q": "What happens to monitoring if my store moves to a new platform or theme?",
+      "a": "A platform or theme change can reset many fixes, so it is worth an audit of the new templates. Book a call so the monitored pages can be updated."
+    },
+    {
+      "q": "Can monitoring check that my checkout works with only a keyboard every month?",
+      "a": "Yes, the manual sample can include a full keyboard-only purchase, which is one of the checks that most often finds blocking barriers."
+    },
+    {
+      "q": "How do I book a call about accessibility monitoring?",
+      "a": "Use the 15-minute booking link on this page or write to jeremy@jeiperdservices.com."
+    }
+  ],
+  "/es/monitoreo-accesibilidad/": [
+    {
+      "q": "¿Cuánto cuesta el monitoreo continuo de accesibilidad para una tienda Shopify o WooCommerce?",
+      "a": "US$150 al mes, con tarjeta a través de Creem. Incluye una re-auditoría automática semanal, un muestreo manual mensual y un informe."
+    },
+    {
+      "q": "¿Qué se hace cada semana en el plan de monitoreo de accesibilidad?",
+      "a": "Se vuelven a probar sus páginas autorizadas con axe-core, el mismo motor automático de la auditoría, así que las barreras nuevas detectables aparecen en pocos días."
+    },
+    {
+      "q": "¿Qué revisa el muestreo manual mensual de accesibilidad?",
+      "a": "Una muestra de su tienda se prueba a mano: comprar solo con teclado, con un lector de pantalla como NVDA o VoiceOver, y con zoom. Son las barreras que las herramientas automáticas no ven."
+    },
+    {
+      "q": "¿Qué trae el informe mensual del monitoreo de accesibilidad?",
+      "a": "Lo que cambió desde el informe anterior, las barreras encontradas con su criterio WCAG y qué corregir primero."
+    },
+    {
+      "q": "¿Por qué necesita monitoreo una tienda que ya pasó una auditoría de accesibilidad?",
+      "a": "La auditoría describe su tienda en una fecha. Productos nuevos, actualizaciones del tema, apps, ventanas emergentes y campañas cambian el código, y cada cambio puede traer de vuelta una barrera."
+    },
+    {
+      "q": "¿Qué cambios de una tienda rompen más la accesibilidad después de una auditoría?",
+      "a": "Actualizaciones del tema, apps y widgets nuevos, ventanas emergentes y banners, imágenes de producto sin texto alternativo y formularios nuevos. El monitoreo está pensado para detectarlos."
+    },
+    {
+      "q": "¿El monitoreo de accesibilidad sustituye a la auditoría WCAG completa?",
+      "a": "No. El monitoreo evita que una tienda auditada pierda lo ganado. Si su tienda nunca se auditó, primero van la auditoría y los arreglos."
+    },
+    {
+      "q": "¿Puedo contratar el monitoreo sin haber hecho la auditoría con usted?",
+      "a": "El monitoreo se ofrece como paso siguiente a la auditoría y los arreglos. Si la auditaron en otro sitio, reserve antes una llamada de 15 minutos para acordar el punto de partida."
+    },
+    {
+      "q": "¿La cuota mensual incluye corregir los problemas que encuentra el monitoreo?",
+      "a": "El informe dice qué corregir y en qué orden. Los arreglos de código se presupuestan aparte como sprint de corrección, o los aplica su propio desarrollador."
+    },
+    {
+      "q": "¿Mi desarrollador o mi agencia pueden corregir lo que señala el informe de monitoreo?",
+      "a": "Sí. Cada problema viene con su criterio WCAG para que sepa qué cambiar, y la siguiente prueba semanal muestra si el arreglo funcionó."
+    },
+    {
+      "q": "¿El monitoreo de accesibilidad sirve para tiendas WordPress además de Shopify?",
+      "a": "Sí. Cubre tiendas Shopify, WooCommerce y WordPress, las mismas plataformas que la auditoría."
+    },
+    {
+      "q": "¿Necesita acceso de administrador a mi tienda para monitorear la accesibilidad?",
+      "a": "No hace falta para probar las páginas que usted autoriza. Se prefiere una copia en staging cuando los cambios se prueban antes de publicarlos."
+    },
+    {
+      "q": "¿Qué páginas de mi tienda se monitorean?",
+      "a": "Las URL que usted autoriza por escrito, normalmente las plantillas clave: inicio, categoría, producto, carrito, pago, cuenta y formularios."
+    },
+    {
+      "q": "¿Van a monitorear mi tienda sin autorización escrita?",
+      "a": "No. Solo se prueban las URL que usted autoriza por escrito, y nunca se prueban sistemas de terceros."
+    },
+    {
+      "q": "¿El monitoreo prueba las apps de terceros instaladas en mi tienda?",
+      "a": "Prueba sus páginas como las ve el comprador, incluido lo que añaden las apps. No prueba los sistemas propios de los proveedores de esas apps."
+    },
+    {
+      "q": "¿El monitoreo de accesibilidad hace que mi tienda cumpla la ADA?",
+      "a": "Nadie puede prometerlo con honestidad. El monitoreo documenta hallazgos a lo largo del tiempo y ayuda a corregir barreras rápido, lo que baja el riesgo, pero no es una certificación legal."
+    },
+    {
+      "q": "¿Un informe mensual de monitoreo prueba la conformidad en una demanda?",
+      "a": "No. Documenta hallazgos en una fecha y el trabajo hecho. Su abogado decide cómo usarlo; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Qué hago si recibo una carta de demanda por accesibilidad mientras tengo monitoreo?",
+      "a": "Hable primero con su abogado. Él dirige la estrategia legal y el historial y los hallazgos del monitoreo se pueden aportar como información técnica."
+    },
+    {
+      "q": "¿El monitoreo instala un overlay o widget de accesibilidad en mi tienda?",
+      "a": "No. No se instalan ni se recomiendan overlays. El monitoreo prueba el código que usan sus compradores."
+    },
+    {
+      "q": "¿Qué es una declaración de accesibilidad y la recibo con el monitoreo?",
+      "a": "Es una página pública que explica cuán accesible es el sitio, los problemas conocidos y cómo avisar de una barrera. Durante el monitoreo se propone una plantilla para adaptarla y revisarla con su abogado."
+    },
+    {
+      "q": "¿Cada cuánto debería volver a probar la accesibilidad una tienda online?",
+      "a": "Tan a menudo como cambia la tienda. Las pruebas automáticas semanales detectan retrocesos rápidos; la revisión manual mensual encuentra lo que la automatización no ve."
+    },
+    {
+      "q": "¿Qué parte de los problemas de accesibilidad encuentran las pruebas automáticas?",
+      "a": "Solo una parte. Trampas de teclado, un orden confuso para el lector de pantalla o un pago que no se puede terminar suelen necesitar a una persona, por eso el plan incluye un muestreo manual."
+    },
+    {
+      "q": "¿Por qué probar cada mes con teclado y con lector de pantalla?",
+      "a": "Muchos compradores no usan ratón, y quien usa lector de pantalla depende de etiquetas y de un orden que una página puede no tener aunque se vea bien. Las dos pruebas encuentran rápido barreras que impiden comprar."
+    },
+    {
+      "q": "¿El monitoreo revisa el contraste de banners y etiquetas de oferta nuevos?",
+      "a": "Las pruebas automáticas marcan el texto con contraste por debajo de WCAG AA en el código. El texto dentro de imágenes necesita una revisión manual, que puede entrar en el muestreo mensual."
+    },
+    {
+      "q": "¿El monitoreo detecta imágenes de producto nuevas sin texto alternativo?",
+      "a": "Sí, las pruebas automáticas marcan imágenes sin alternativa textual. Si ese texto describe bien el producto lo tiene que comprobar una persona."
+    },
+    {
+      "q": "¿Cuánto tardo en enterarme de una barrera de accesibilidad nueva?",
+      "a": "Las pruebas automáticas son semanales, así que un retroceso suele aparecer en una semana; el informe mensual lo pone en contexto con qué corregir primero."
+    },
+    {
+      "q": "¿Puedo cancelar la suscripción de monitoreo de accesibilidad?",
+      "a": "Sí. Los planes mensuales se cancelan con 30 días de aviso, y el mes ya empezado no se reembolsa."
+    },
+    {
+      "q": "¿Cómo se paga el monitoreo de accesibilidad y quién emite la factura?",
+      "a": "Cada mes, con tarjeta a través de Creem, que es el comercio registrado y se ocupa de impuestos y facturas."
+    },
+    {
+      "q": "¿Hay precio de lanzamiento para el monitoreo de accesibilidad?",
+      "a": "La portada indica un precio de lanzamiento de US$149 al mes mientras se consiguen las primeras reseñas; el enlace de pago de esta página es de US$150 al mes."
+    },
+    {
+      "q": "¿El monitoreo puede cubrir una tienda bilingüe en español e inglés?",
+      "a": "Sí, indique qué versiones de idioma entran en las URL autorizadas. La revisión del contenido en español, como textos alternativos y subtítulos, es una opción aparte del alcance."
+    },
+    {
+      "q": "¿El monitoreo de accesibilidad sirve para tiendas que venden en la UE?",
+      "a": "Puede ser parte de cómo una tienda de la UE sigue su accesibilidad, y las auditorías para la UE se refieren a la EN 301 549. Si la Ley Europea de Accesibilidad le aplica es algo que debe confirmar su abogado."
+    },
+    {
+      "q": "¿Vale la pena el monitoreo para una tienda pequeña que casi no cambia?",
+      "a": "Es más útil en tiendas que cambian a menudo. Si la suya casi no cambia, quizá baste una nueva prueba después de cada actualización grande; una llamada de 15 minutos ayuda a decidir."
+    },
+    {
+      "q": "¿Qué es un retroceso de accesibilidad web?",
+      "a": "Una barrera que se corrigió y vuelve, o una nueva que trae un cambio, como una actualización del tema que quita el foco visible o una ventana emergente que atrapa el teclado."
+    },
+    {
+      "q": "¿Por qué las ventanas emergentes y los avisos de cookies rompen tanto la accesibilidad?",
+      "a": "Pueden atrapar el foco del teclado, ocultar contenido al lector de pantalla o no tener un botón de cerrar con nombre, y eso puede frenar al comprador antes del pago."
+    },
+    {
+      "q": "¿Una actualización del tema de Shopify puede deshacer los arreglos de accesibilidad?",
+      "a": "Sí. Si los arreglos están en los archivos del tema, una actualización o un tema nuevo pueden reemplazarlos. Las pruebas semanales muestran pronto si pasó."
+    },
+    {
+      "q": "¿Qué hago primero cuando el informe muestra una barrera nueva?",
+      "a": "Corregir lo que impide comprar: pago, carrito, producto y formularios. El informe ordena los hallazgos para que sepa por dónde empezar."
+    },
+    {
+      "q": "¿Tengo que avisar cuando lanzamos una página o una campaña nueva?",
+      "a": "Ayuda. Las URL nuevas tienen que entrar en la lista autorizada para incluirlas en las pruebas semanales y en el muestreo manual."
+    },
+    {
+      "q": "¿Mis accesos y los hallazgos se mantienen privados durante el monitoreo?",
+      "a": "Sí. Los accesos a staging y los hallazgos son confidenciales, no se guardan en repositorios públicos y se borran 30 días después de terminar."
+    },
+    {
+      "q": "¿Qué diferencia hay entre este monitoreo y una suscripción a un escáner automático?",
+      "a": "Un escáner da solo resultados automáticos. Este plan añade una persona que prueba una muestra a mano cada mes y explica qué corregir primero."
+    },
+    {
+      "q": "¿Puedo ver qué encuentra la herramienta antes de suscribirme?",
+      "a": "Sí. La revisión gratuita de la portada ejecuta axe-core en una página de su propia tienda desde su navegador, y el caso de estudio muestra una tienda demo antes y después de los arreglos."
+    },
+    {
+      "q": "¿La revisión gratuita de una página reemplaza al monitoreo semanal?",
+      "a": "No. Es una mirada automática a una página que hace usted; el monitoreo repite las pruebas cada semana en todas las páginas autorizadas y añade pruebas manuales."
+    },
+    {
+      "q": "¿Qué significa WCAG 2.2 AA para una tienda que ya está en monitoreo?",
+      "a": "Es la norma a la que se refiere cada hallazgo. El monitoreo comprueba que los cambios de su tienda sigan cumpliendo los criterios que se corrigieron."
+    },
+    {
+      "q": "¿El monitoreo me ayuda a mantener al día mi declaración de accesibilidad?",
+      "a": "Sí. Los hallazgos de cada mes muestran qué problemas conocidos se corrigieron y cuáles son nuevos, que es lo que necesita la lista de la declaración."
+    },
+    {
+      "q": "¿Quién hace las pruebas manuales de accesibilidad del plan de monitoreo?",
+      "a": "Jeremy López, que también hace las auditorías, en remoto desde República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Cómo empiezo el monitoreo de accesibilidad de mi tienda?",
+      "a": "Suscríbase con el enlace de Creem de esta página o reserve una llamada de 15 minutos, y después envíe la lista de URL que autoriza probar."
+    },
+    {
+      "q": "¿Una agencia puede usar el monitoreo para varias tiendas de sus clientes?",
+      "a": "Cada tienda necesita la autorización escrita de su dueño. Para varias tiendas, reserve una llamada y acordamos el alcance antes de suscribirse."
+    },
+    {
+      "q": "¿El monitoreo de accesibilidad hace más lenta mi tienda o cambia su código?",
+      "a": "No. Las pruebas cargan sus páginas como un visitante y no instalan nada en su tienda."
+    },
+    {
+      "q": "¿Qué pasa con el monitoreo si mi tienda cambia de plataforma o de tema?",
+      "a": "Un cambio de plataforma o de tema puede perder muchos arreglos, así que conviene auditar las plantillas nuevas. Reserve una llamada para actualizar las páginas monitoreadas."
+    },
+    {
+      "q": "¿El monitoreo puede comprobar cada mes que el pago funciona solo con teclado?",
+      "a": "Sí, el muestreo manual puede incluir una compra completa solo con teclado, una de las pruebas que más barreras de bloqueo encuentra."
+    },
+    {
+      "q": "¿Cómo reservo una llamada sobre el monitoreo de accesibilidad?",
+      "a": "Use el enlace para agendar 15 minutos de esta página o escriba a jeremy@jeiperdservices.com."
+    }
   ]
 }

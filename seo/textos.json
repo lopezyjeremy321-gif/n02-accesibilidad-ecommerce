@@ -1,11 +1,11 @@
 {
   "/": {
-    "title": "Accessibility audit for Shopify and WooCommerce stores",
+    "title": "WCAG accessibility audit for online stores | Jeiperd",
     "description": "Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check."
   },
   "/es/": {
-    "title": "Auditoría de accesibilidad WCAG para tiendas Shopify",
-    "description": "Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código y monitoreo. Sin overlays."
+    "title": "Auditoría de accesibilidad WCAG para tiendas | Jeiperd",
+    "description": "Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código. Sin overlays. Pruebe la revisión."
   },
   "/alta/": {
     "title": "Accessibility audit onboarding form for store owners",
@@ -14,5 +14,13 @@
   "/es/alta/": {
     "title": "Formulario de alta para auditoría de accesibilidad",
     "description": "Formulario de alta para clientes de la auditoría de accesibilidad: URL de la tienda, plataforma, plantillas clave, acceso a staging y fecha límite."
+  },
+  "/accessibility-monitoring/": {
+    "title": "Accessibility monitoring for online stores | Jeiperd",
+    "description": "Monthly accessibility monitoring for US$150: weekly automated re-audit, a monthly manual sample and a report for your store. Book a 15-min call."
+  },
+  "/es/monitoreo-accesibilidad/": {
+    "title": "Monitoreo de accesibilidad para tiendas | Jeiperd",
+    "description": "Monitoreo de accesibilidad por US$150 al mes: re-auditoría automática semanal, muestreo manual mensual e informe de su tienda. Agende 15 minutos."
   }
 }

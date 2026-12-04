@@ -38,3 +38,6 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:var
 .form-alta{display:grid;gap:12px;max-width:640px}.form-alta label{display:grid;gap:4px;font-weight:700}
 input,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
 .note li{margin-bottom:6px}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.creem-pagos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+/* Una sola llamada principal por página: los enlaces de pago de Creem van con menos peso visual */
+.creem-pagos .cta{background:transparent;color:var(--link);border:1px solid currentColor}

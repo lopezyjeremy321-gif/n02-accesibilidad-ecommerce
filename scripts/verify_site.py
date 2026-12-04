@@ -44,7 +44,7 @@ def main():
         for scheme in ("light", "dark"):
             ctx = b.new_context(color_scheme=scheme, viewport={"width": 1280, "height": 900})
             pg = ctx.new_page()
-            for path in ("/", "/es/", "/es/alta/"):
+            for path in ("/", "/es/", "/es/alta/", "/accessibility-monitoring/", "/es/monitoreo-accesibilidad/"):
                 pg.goto(f"http://127.0.0.1:4440{path}")
                 v = axe.run(pg, options={"runOnly": {"type": "tag", "values": TAGS}}).response["violations"]
                 out["axe"][f"{path} {scheme}"] = [{"id": x["id"], "n": len(x["nodes"]), "target": x["nodes"][0]["target"]} for x in v]
@@ -65,7 +65,7 @@ def main():
         out["escaner_en_tienda_demo"] = {"pide_confirmacion_antes": boton_desactivado, **res}
         m = b.new_context(viewport={"width": 390, "height": 844})
         pg = m.new_page()
-        for path in ("/", "/es/"):
+        for path in ("/", "/es/", "/accessibility-monitoring/", "/es/monitoreo-accesibilidad/"):
             pg.goto(f"http://127.0.0.1:4440{path}")
             out[f"movil_sin_scroll_horizontal {path}"] = pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
         b.close()

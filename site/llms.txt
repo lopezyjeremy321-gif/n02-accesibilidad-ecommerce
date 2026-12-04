@@ -1,10 +1,12 @@
-# Accessibility audit for Shopify and WooCommerce stores
+# WCAG accessibility audit for online stores
 
 > Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check.
 
 ## Pages
-- [Accessibility audit for Shopify and WooCommerce stores](https://n02-accesibilidad-ecommerce.vercel.app/): Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check.
-- [Auditoría de accesibilidad WCAG para tiendas Shopify](https://n02-accesibilidad-ecommerce.vercel.app/es/): Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código y monitoreo. Sin overlays.
+- [WCAG accessibility audit for online stores | Jeiperd](https://n02-accesibilidad-ecommerce.vercel.app/): Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check.
+- [Accessibility monitoring for online stores | Jeiperd](https://n02-accesibilidad-ecommerce.vercel.app/accessibility-monitoring/): Monthly accessibility monitoring for US$150: weekly automated re-audit, a monthly manual sample and a report for your store. Book a 15-min call.
+- [Auditoría de accesibilidad WCAG para tiendas | Jeiperd](https://n02-accesibilidad-ecommerce.vercel.app/es/): Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código. Sin overlays. Pruebe la revisión.
+- [Monitoreo de accesibilidad para tiendas | Jeiperd](https://n02-accesibilidad-ecommerce.vercel.app/es/monitoreo-accesibilidad/): Monitoreo de accesibilidad por US$150 al mes: re-auditoría automática semanal, muestreo manual mensual e informe de su tienda. Agende 15 minutos.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

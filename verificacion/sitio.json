@@ -3,9 +3,13 @@
   "/ light": [],
   "/es/ light": [],
   "/es/alta/ light": [],
+  "/accessibility-monitoring/ light": [],
+  "/es/monitoreo-accesibilidad/ light": [],
   "/ dark": [],
   "/es/ dark": [],
-  "/es/alta/ dark": []
+  "/es/alta/ dark": [],
+  "/accessibility-monitoring/ dark": [],
+  "/es/monitoreo-accesibilidad/ dark": []
  },
  "escaner_en_tienda_demo": {
   "pide_confirmacion_antes": true,
@@ -21,5 +25,7 @@
  },
  "movil_sin_scroll_horizontal /": true,
  "movil_sin_scroll_horizontal /es/": true,
+ "movil_sin_scroll_horizontal /accessibility-monitoring/": true,
+ "movil_sin_scroll_horizontal /es/monitoreo-accesibilidad/": true,
  "axe_total": 0
 }
