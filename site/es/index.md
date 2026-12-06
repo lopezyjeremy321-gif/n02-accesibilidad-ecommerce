@@ -3,7 +3,7 @@ title: "Auditoría de accesibilidad WCAG para tiendas | Jeiperd"
 description: "Auditorías WCAG 2.2 AA manuales y automáticas para tiendas Shopify, WooCommerce y WordPress, con corrección de código. Sin overlays. Pruebe la revisión."
 url: "https://n02-accesibilidad-ecommerce.vercel.app/es/"
 lang: "es"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## Por qué ahora

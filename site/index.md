@@ -3,7 +3,7 @@ title: "WCAG accessibility audit for online stores | Jeiperd"
 description: "Manual and automated WCAG 2.2 AA audits for Shopify, WooCommerce and WordPress stores, with code fixes and monitoring. No overlays. Try the free check."
 url: "https://n02-accesibilidad-ecommerce.vercel.app/"
 lang: "en"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## Why now

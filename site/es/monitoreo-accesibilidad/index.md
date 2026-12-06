@@ -3,7 +3,7 @@ title: "Monitoreo de accesibilidad para tiendas | Jeiperd"
 description: "Monitoreo de accesibilidad por US$150 al mes: re-auditoría automática semanal, muestreo manual mensual e informe de su tienda. Agende 15 minutos."
 url: "https://n02-accesibilidad-ecommerce.vercel.app/es/monitoreo-accesibilidad/"
 lang: "es"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## Qué incluye

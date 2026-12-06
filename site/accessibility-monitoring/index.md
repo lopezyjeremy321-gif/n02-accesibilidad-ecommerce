@@ -3,7 +3,7 @@ title: "Accessibility monitoring for online stores | Jeiperd"
 description: "Monthly accessibility monitoring for US$150: weekly automated re-audit, a monthly manual sample and a report for your store. Book a 15-min call."
 url: "https://n02-accesibilidad-ecommerce.vercel.app/accessibility-monitoring/"
 lang: "en"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## What's included

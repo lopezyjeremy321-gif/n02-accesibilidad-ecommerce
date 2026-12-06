@@ -3,7 +3,7 @@ title: "Formulario de alta para auditoría de accesibilidad"
 description: "Formulario de alta para clientes de la auditoría de accesibilidad: URL de la tienda, plataforma, plantillas clave, acceso a staging y fecha límite."
 url: "https://n02-accesibilidad-ecommerce.vercel.app/es/alta/"
 lang: "es"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 # Formulario de alta · accesibilidad
