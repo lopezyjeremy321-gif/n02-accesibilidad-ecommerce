@@ -1,5 +1,8 @@
 # Accesibilidad para e-commerce pyme (N2) · negocio listo para vender
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Auditoría y corrección WCAG 2.2 AA, desde $1.500](https://jeiperd-servicios.vercel.app/es/accesibilidad/) · [English](https://jeiperd-servicios.vercel.app/accessibility/)
+
 Página de venta en inglés y español con un **escáner gratuito de una página** que el dueño ejecuta en su propia tienda (marcador con axe-core, con confirmación de autorización), y todo lo necesario para vender y entregar: SOW con la cláusula de «no es certificación», runbook, declaración de accesibilidad, plan de remediación priorizado, textos para plataformas, prospección con la segmentación obligatoria, CRM y productos para Creem. Prueba técnica: [PP01 · auditor WCAG](https://pp01-wcag-auditor.vercel.app/es/).
 
 Página: https://n02-accesibilidad-ecommerce.vercel.app/es/ · Inglés: https://n02-accesibilidad-ecommerce.vercel.app/ · Resumen: [ES](https://n02-accesibilidad-ecommerce.vercel.app/resumen-es.pdf) · [EN](https://n02-accesibilidad-ecommerce.vercel.app/resumen-en.pdf)
